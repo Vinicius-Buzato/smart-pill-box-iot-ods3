@@ -15,7 +15,7 @@ Protótipo de sistema embarcado IoT voltado ao **Objetivo de Desenvolvimento Sus
 - [2. Software Embarcado e Documentação do Código](#2-software-embarcado-e-documentação-do-código)
 - [3. Hardware, Gabinete e Medidas do Protótipo](#3-hardware-gabinete-e-medidas-do-protótipo)
 - [4. Interfaces, Protocolos e Comunicação em Rede (TCP/IP + MQTT)](#4-interfaces-protocolos-e-comunicação-em-rede-tcpip--mqtt)
-- [5. Resultados Visuais e Diagramas](#5-resultados-visuais-e-diagramas)
+- [5. Diagramas e Gráficos de Referência](#5-diagramas-e-gráficos-de-referência)
 - [6. Estrutura do Repositório](#6-estrutura-do-repositório)
 
 ---
@@ -83,17 +83,15 @@ Na etapa atual, o circuito foi validado em ambiente de simulação eletrônica (
 
 ---
 
-## 5. Resultados Visuais e Diagramas
+## 5. Diagramas e Gráficos de Referência
 
-![Diagrama de Blocos da Arquitetura MQTT](diagrams/diagrama_blocos_arquitetura_mqtt.png)
+Os arquivos visuais referentes à arquitetura, simulação e desempenho estão disponíveis na pasta `diagrams/`:
 
-![Esquema do Circuito no Wokwi](diagrams/esquema_circuito_wokwi.png)
-
-![Fluxograma de Operação do Smart Pill Box](diagrams/fluxograma_operacao_smart_pill_box.png)
-
-![Latência do Sensor e Atuadores](diagrams/grafico_latencia_sensor_atuadores.png)
-
-![Série Temporal de Adesão no HX711](diagrams/serie_temporal_adesao_hx711.jpg)
+* [Diagrama de Blocos da Arquitetura MQTT](diagrams/diagrama_blocos_arquitetura_mqtt.png)[cite: 9]
+* [Esquema do Circuito no Wokwi](diagrams/esquema_circuito_wokwi.png)[cite: 6]
+* [Fluxograma de Operação do Smart Pill Box](diagrams/fluxograma_operacao_smart_pill_box.png)[cite: 8]
+* [Gráfico de Latência do Sensor e Atuadores](diagrams/grafico_latencia_sensor_atuadores.png)[cite: 10]
+* [Gráfico de Série Temporal de Adesão no HX711](diagrams/serie_temporal_adesao_hx711.png)[cite: 7]
 
 ---
 
