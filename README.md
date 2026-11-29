@@ -15,7 +15,8 @@ Protótipo de sistema embarcado IoT voltado ao **Objetivo de Desenvolvimento Sus
 - [2. Software Embarcado e Documentação do Código](#2-software-embarcado-e-documentação-do-código)
 - [3. Hardware, Gabinete e Medidas do Protótipo](#3-hardware-gabinete-e-medidas-do-protótipo)
 - [4. Interfaces, Protocolos e Comunicação em Rede (TCP/IP + MQTT)](#4-interfaces-protocolos-e-comunicação-em-rede-tcpip--mqtt)
-- [5. Estrutura do Repositório](#5-estrutura-do-repositório)
+- [5. Resultados Visuais e Diagramas](#5-resultados-visuais-e-diagramas)
+- [6. Estrutura do Repositório](#6-estrutura-do-repositório)
 
 ---
 
@@ -29,10 +30,12 @@ Protótipo de sistema embarcado IoT voltado ao **Objetivo de Desenvolvimento Sus
 
 ### Passo a Passo para Reproduzir (Simulação no Wokwi ou Arduino IDE)
 1. Acesse o **Wokwi** (ou abra a **Arduino IDE** com o suporte a placas ESP32 instalado).
-2. Monte o circuito com **ESP32 DevKit V1**, **módulo HX711 + célula de carga**, **buzzer ativo**, **LED** e **resistor de 220 Ω** conforme a tabela de pinagem da Seção 3.
-3. Instale/inclua as bibliotecas `HX711 Arduino Library` e `PubSubClient` (presentes em `firmware/smart_pill_box/libraries.txt`).
-4. Cole o conteúdo de `firmware/smart_pill_box/smart_pill_box.ino` no editor e inicie a simulação ou faça o *upload* para a placa.
-5. Abra o **Serial Monitor** a **115200 bps** para acompanhar as leituras de massa, o acionamento dos atuadores e os logs de publicação/assinatura MQTT.
+2. Utilize os arquivos em `firmware/smart_pill_box/`:
+   * `smart_pill_box.ino`: código principal em C/C++.
+   * `libraries.txt`: dependências (`HX711 Arduino Library` e `PubSubClient`).
+   * `diagram.json`: definição do circuito e conexões no Wokwi (`ESP32`, `HX711`, célula de carga, buzzer, LED e resistor de `220 Ω`).
+   * `wokwi.toml`: configuração de referência do ambiente Wokwi.
+3. Inicie a simulação no Wokwi (ou faça o *upload* na placa via Arduino IDE) e abra o **Serial Monitor** a **115200 bps** para acompanhar as leituras de massa, o acionamento dos atuadores e os logs de publicação/assinatura MQTT.
 
 ---
 
@@ -80,15 +83,36 @@ Na etapa atual, o circuito foi validado em ambiente de simulação eletrônica (
 
 ---
 
-## 5. Estrutura do Repositório
+## 5. Resultados Visuais e Diagramas
+
+![Diagrama de Blocos da Arquitetura MQTT](diagrams/diagrama_blocos_arquitetura_mqtt.png)
+
+![Esquema do Circuito no Wokwi](diagrams/esquema_circuito_wokwi.png)
+
+![Fluxograma de Operação do Smart Pill Box](diagrams/fluxograma_operacao_smart_pill_box.png)
+
+![Latência do Sensor e Atuadores](diagrams/grafico_latencia_sensor_atuadores.png)
+
+![Série Temporal de Adesão no HX711](diagrams/serie_temporal_adesao_hx711.jpg)
+
+---
+
+## 6. Estrutura do Repositório
 
 ```text
 ├── README.md
 ├── firmware/
 │   └── smart_pill_box/
 │       ├── smart_pill_box.ino
-│       └── libraries.txt
+│       ├── libraries.txt
+│       ├── diagram.json
+│       └── wokwi.toml
 ├── docs/
 │   ├── hardware_e_gabinete.md
 │   └── protocolo_mqtt.md
 └── diagrams/
+    ├── diagrama_blocos_arquitetura_mqtt.png
+    ├── esquema_circuito_wokwi.png
+    ├── fluxograma_operacao_smart_pill_box.png
+    ├── grafico_latencia_sensor_atuadores.png
+    └── serie_temporal_adesao_hx711.jpg

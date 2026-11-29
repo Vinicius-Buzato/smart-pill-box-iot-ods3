@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": -40.06,
+      "left": 234.1,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hx711",
+      "id": "cell1",
+      "top": 10.6,
+      "left": -79.4,
+      "rotate": 180,
+      "attrs": { "type": "5kg" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -10.8,
+      "left": 429,
+      "rotate": 90,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 100.8,
+      "left": 393.05,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 45.3,
+      "left": 522.9,
+      "rotate": 90,
+      "attrs": { "volume": "0.1" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "cell1:VCC", "esp:3V3", "red", [ "h28.8", "v-48", "h230.4" ] ],
+    [ "cell1:SCK", "esp:4", "green", [ "h48", "v58.4", "h96" ] ],
+    [ "cell1:DT", "esp:5", "yellow", [ "h38.4", "v58.1", "h134.4" ] ],
+    [ "cell1:GND", "esp:GND.2", "magenta", [ "h28.8", "v57.9", "h230.4" ] ],
+    [ "led1:C", "esp:GND.1", "green", [ "v-9.2", "h-192" ] ],
+    [ "bz1:1", "esp:GND.1", "black", [ "v-86.4", "h-278.4" ] ],
+    [ "led1:A", "r1:1", "green", [ "h0" ] ],
+    [ "r1:2", "esp:19", "green", [ "h0" ] ],
+    [ "bz1:2", "esp:18", "green", [ "v66.8", "h-230.4" ] ]
+  ],
+  "dependencies": {}
+}
