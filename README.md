@@ -93,7 +93,7 @@ Na etapa atual, o circuito foi validado em ambiente de simulação eletrônica (
 
 ![Latência do Sensor e Atuadores](diagrams/grafico_latencia_sensor_atuadores.png)
 
-![Série Temporal de Adesão no HX711](diagrams/serie_temporal_adesao_hx711.jpg)
+![Série Temporal de Adesão no HX711](diagrams/serie_temporal_adesao_hx711.png)
 
 ---
 
